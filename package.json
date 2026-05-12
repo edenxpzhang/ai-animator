@@ -1,41 +1,31 @@
 {
-  "name": "ai-animator",
+  "name": "@ai-animator/react",
   "version": "0.1.0",
-  "description": "🎨 AI-powered animation generator for React - Create stunning animations with natural language",
+  "description": "🎨 AI-powered animation component for React",
   "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
   "scripts": {
-    "dev": "turbo dev",
-    "build": "turbo build",
-    "test": "turbo test",
-    "lint": "turbo lint",
-    "clean": "turbo clean && rm -rf node_modules",
-    "release": "changeset publish"
+    "dev": "vite build --watch",
+    "build": "vite build && tsc --emitDeclarationOnly",
+    "preview": "vite preview"
   },
-  "keywords": [
-    "animation",
-    "react",
-    "ai",
-    "generator",
-    "css-animation",
-    "canvas",
-    "webgl"
-  ],
+  "keywords": ["animation", "react", "ai", "component"],
   "author": "edenxpzhang",
   "license": "MIT",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/edenxpzhang/ai-animator.git"
+  "peerDependencies": {
+    "react": ">=16.8.0",
+    "react-dom": ">=16.8.0"
   },
-  "bugs": {
-    "url": "https://github.com/edenxpzhang/ai-animator/issues"
-  },
-  "homepage": "https://github.com/edenxpzhang/ai-animator#readme",
   "devDependencies": {
-    "turbo": "^1.10.0",
-    "@changesets/cli": "^2.26.0",
-    "typescript": "^5.0.0"
-  },
-  "engines": {
-    "node": ">=16.0.0"
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^4.3.0",
+    "@vitejs/plugin-react": "^4.0.0"
   }
 }

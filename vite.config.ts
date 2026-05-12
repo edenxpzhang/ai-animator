@@ -4,23 +4,19 @@
  */
 
 import { defineConfig } from 'vite';
-import dts from 'vite-plugin-dts';
+import react from '@vitejs/plugin-react';
+import { resolve } from 'path';
 
 export default defineConfig({
+  plugins: [react()],
   build: {
     lib: {
-      entry: 'src/index.ts',
-      name: 'AIAnimatorCore',
+      entry: resolve(__dirname, 'src/index.ts'),
+      name: 'AIAnimator',
       fileName: 'index'
     },
     rollupOptions: {
-      external: ['nanoid']
-    }
-  },
-  plugins: [dts()],
-  resolve: {
-    alias: {
-      '@': '/src'
+      external: ['react', 'react-dom']
     }
   }
 });

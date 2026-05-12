@@ -1,8 +1,3 @@
-/**
- * @generated-by AI: edenxpzhang
- * @generated-date 2026-05-12
- */
-
 {
   "compilerOptions": {
     "target": "ES2020",
@@ -12,18 +7,17 @@
     "strict": true,
     "jsx": "react-jsx",
     "resolveJsonModule": true,
-    "allowJs": true,
-    "checkJs": false,
-    "noEmit": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "baseUrl": ".",
-    "paths": {
-      "@ai-animator/core": ["packages/core/src"],
-      "@ai-animator/react": ["packages/react/src"]
-    }
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "isolatedModules": true,
+    "noEmit": false
   },
-  "include": ["packages/*/src"],
+  "include": ["src"],
   "exclude": ["node_modules", "dist"]
 }
