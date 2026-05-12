@@ -1,0 +1,41 @@
+{
+  "name": "ai-animator",
+  "version": "0.1.0",
+  "description": "🎨 AI-powered animation generator for React - Create stunning animations with natural language",
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "clean": "turbo clean && rm -rf node_modules",
+    "release": "changeset publish"
+  },
+  "keywords": [
+    "animation",
+    "react",
+    "ai",
+    "generator",
+    "css-animation",
+    "canvas",
+    "webgl"
+  ],
+  "author": "edenxpzhang",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edenxpzhang/ai-animator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/edenxpzhang/ai-animator/issues"
+  },
+  "homepage": "https://github.com/edenxpzhang/ai-animator#readme",
+  "devDependencies": {
+    "turbo": "^1.10.0",
+    "@changesets/cli": "^2.26.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

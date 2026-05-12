@@ -1,0 +1,28 @@
+{
+  "name": "@ai-animator/core",
+  "version": "0.1.0",
+  "description": "Core engine for AI Animator - Animation generation and rendering",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["animation", "core", "renderer"],
+  "author": "edenxpzhang",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^4.3.0",
+    "typescript": "^5.0.0",
+    "@types/node": "^18.0.0"
+  },
+  "dependencies": {
+    "nanoid": "^3.3.0"
+  }
+}
